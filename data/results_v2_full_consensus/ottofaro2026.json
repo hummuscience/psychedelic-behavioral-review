@@ -1,0 +1,511 @@
+{
+  "study_id": "Ottofaro2026",
+  "doi": "10.1016/j.neulet.2026.138735",
+  "species": "mouse",
+  "strain": "C57BL/6J",
+  "age": {
+    "value": "young_adult",
+    "age_min_days": 56,
+    "age_max_days": 70,
+    "evidence": "Adult male C57BL/6J mice (The Jackson Laboratory, Bar Harbor, ME), 8-10 weeks of age",
+    "confidence": "high"
+  },
+  "sex": {
+    "value": "male",
+    "n_male": null,
+    "n_female": null,
+    "evidence": "Adult male C57BL/6J mice ... all experiments were conducted in male mice",
+    "confidence": "high"
+  },
+  "psychedelic": "Psilocybin",
+  "dosing": [
+    {
+      "compound": "Psilocybin",
+      "doses_mg_per_kg": [
+        0.3,
+        1.0,
+        2.0
+      ],
+      "doses_raw": "psilocybin (1 mg/kg; Usona Institute) [stress paradigm]; psilocybin (0.3, 1.0 or 2 mg/kg) [HTR]",
+      "vehicle": "saline",
+      "route": "i.p.",
+      "schedule": "acute",
+      "evidence": "On Day 3, mice received a single administration of psilocybin (1 mg/kg; Usona Institute) or vehicle (0.9% saline). ... animals received (i.p.) psilocybin (0.3, 1.0 or 2 mg/kg) or vehicle, and HTRs were recorded for 30 min.",
+      "confidence": "high"
+    }
+  ],
+  "housing_conditions": {
+    "handling": {
+      "value": "yes",
+      "evidence": "Prior to behavioral assays, mice were allowed to acclimate to the vivarium for one week, followed by one week of habituation to handling and transportation to the testing location.",
+      "confidence": "high"
+    },
+    "group_housing": {
+      "value": "no",
+      "evidence": "Upon arrival and throughout the duration of the stress-sensitization paradigm (days 1-5; Fig. 1), mice were individually housed to prevent potential confounding effects of stress and/or drug exposure among cage mates.",
+      "confidence": "high"
+    },
+    "day_night_flipped": {
+      "value": "not_reported",
+      "evidence": "Behavioral testing took place between 9 a.m. and 6 p.m. (light cycle direction not stated)",
+      "confidence": "medium"
+    },
+    "enrichment_housing": {
+      "value": "not_reported",
+      "evidence": "not reported",
+      "confidence": "low"
+    }
+  },
+  "assays": [
+    {
+      "assay_name": "Trauma / stress-sensitization freezing paradigm (contextual fear conditioning + novel-context startle + context re-exposure)",
+      "assay_description": "Med Associates Near Infrared Video Freeze chambers (32x25x25 cm, metal grid floor). Day 1: 5-min baseline then 10 foot shocks (T) or none (NT) in Context A; Day 2: 8-min trauma recall in Context A; Day 3: psilocybin 1 mg/kg i.p. or saline; Day 4: Context B 5-min baseline, single auditory stimulus (125-130 dB, 3 s), 3-min post-stimulus freezing (stress sensitivity); Day 5: 8-min re-exposure to Context B without stimulus (stress sensitization). Outcome: % time freezing.",
+      "experimental_conditions": {
+        "application_type": {
+          "value": "i.p.",
+          "evidence": "Mice then received (i.p.) psilocybin (1 mg/kg) or vehicle (Fig. 1 legend)",
+          "confidence": "high"
+        },
+        "setup_habituation": {
+          "value": "not_reported",
+          "evidence": "mice were transported from the vivarium to the testing room and allowed to habituate for at least 1 h under continuous white noise (room acclimation only; no apparatus pre-exposure described)",
+          "confidence": "low"
+        },
+        "setup_restrain": {
+          "value": "no",
+          "evidence": "mice were placed in a distinct context (Context B) ... Freezing behavior was then recorded (freely moving in chamber)",
+          "confidence": "high"
+        },
+        "food_restriction": {
+          "value": "during",
+          "evidence": "ad libitum access to food ... and water throughout the study (home cage); no food in the test chamber described",
+          "confidence": "medium"
+        },
+        "water_restriction": {
+          "value": "during",
+          "evidence": "ad libitum access to food ... and water throughout the study (home cage); no water in the test chamber described",
+          "confidence": "medium"
+        },
+        "time_to_assay": {
+          "value": "multiple",
+          "value_minutes": 1440,
+          "evidence": "On Day 3 ... psilocybin ... On Day 4 (24 h later) ... Context B; On Day 5 (24 h later), mice were again placed in Context B (i.e., 24 h and 48 h post-dose)",
+          "confidence": "high"
+        }
+      },
+      "sample_size": {
+        "n_total": 48,
+        "n_male": 48,
+        "n_female": null,
+        "n_per_group_min": 6,
+        "evidence": "NT-saline, n = 16 mice; NT-psilocybin, n = 6 mice; T-saline, n = 12 mice; T-psilocybin, n = 14 mice.",
+        "confidence": "high"
+      },
+      "outcomes": {
+        "summary": "Trauma-exposed mice froze more after a novel auditory startle stimulus in Context B (stress sensitivity), but psilocybin (1 mg/kg, 24 h earlier) did not alter baseline or post-stimulus freezing. On re-exposure to Context B (48 h post-dose), psilocybin produced bidirectional effects: it reduced freezing in non-trauma mice and increased freezing in trauma-exposed mice (trauma x psilocybin interaction).",
+        "statistics": "Fig 3A: NT vs T F[1,44]=0.52; Psilocybin F[1,44]=0.15; Interaction F[1,44]=0.92 (all p>0.05). Fig 3B: NT vs T F[1,44]=7.36, p<0.01; Psilocybin F[1,44]=0.49, p>0.05; Interaction F[1,44]=0.48, p>0.05. Three-way ANOVA: Before vs After F[1,88]=20.96, p<0.001; NT vs T F[1,88]=6.80, p<0.05; Psilocybin F[1,88]=0.38, p>0.05; Before vs After x NT vs T F[1,88]=6.60, p<0.05; three-way interaction F[1,88]=0.16, p>0.05. Fig 4: NT vs T F[1,44]=0.16; Psilocybin F[1,44]=0.16; Interaction F[1,44]=5.72, p<0.05; Bonferroni *p<0.05.",
+        "direction": "mixed",
+        "dose_dependent": "n/a",
+        "sex_dependent": "n/a",
+        "time_dependent": "yes",
+        "evidence": "However, psilocybin did not significantly alter this response in either group (Fig. 3B). ... psilocybin pretreatment reduced freezing in the NT group, whereas it increased freezing in the T group (Fig. 4).",
+        "confidence": "high"
+      },
+      "behavioural_complexity": {
+        "B1_num_measures": {
+          "score": 0,
+          "value": "1",
+          "evidence": "Data are expressed as the percentage of time spent freezing throughout.",
+          "confidence": "high"
+        },
+        "B2_temporal_dynamics": {
+          "score": 1,
+          "value": "Yes",
+          "evidence": "continuous exposure to foot shocks ... produced a cumulative increase in freezing behavior across successive shocks (Fig. 2A); freezing before vs after the startle stimulus within the Day 4 session analysed by three-way ANOVA (Table 1)",
+          "confidence": "medium"
+        },
+        "B3_sequential_structure": {
+          "score": 0,
+          "value": "No",
+          "evidence": "No transition or sequence analysis reported.",
+          "confidence": "high"
+        },
+        "B4_ethological": {
+          "score": 0,
+          "value": "No",
+          "evidence": "Freezing only; conditioned freezing is excluded as ethological per rubric.",
+          "confidence": "high"
+        },
+        "B5_social": {
+          "score": 0,
+          "value": "None",
+          "evidence": "No social component; mice tested individually.",
+          "confidence": "high"
+        },
+        "B6_cognitive": {
+          "score": 1,
+          "value": "Yes",
+          "evidence": "mice underwent contextual fear conditioning consisting of a trauma acquisition phase followed by an expression test 24 h later",
+          "confidence": "high"
+        },
+        "B7_automated_classification": {
+          "score": 0,
+          "value": "No",
+          "evidence": "Near Infrared Video Freeze Systems (MED-VFCNIR-M, Med Associates, Inc.) ... Freezing was automatically defined as the absence of movement for ≥1 s (Med Associates = score 0).",
+          "confidence": "high"
+        },
+        "B8_multivariate": {
+          "score": 0,
+          "value": "No",
+          "evidence": "Only ANOVAs/t-tests on freezing; no multivariate analysis.",
+          "confidence": "high"
+        },
+        "raw_total": 2
+      },
+      "environmental_complexity": {
+        "E1_environment_type": {
+          "score": 0,
+          "value": "Standard apparatus",
+          "evidence": "Each polycarbonate chamber (32 ×25 ×25 cm) was equipped with a metal grid floor and enclosed within a sound-attenuating box",
+          "confidence": "high"
+        },
+        "E2_shelter": {
+          "score": 0,
+          "value": "No",
+          "evidence": "Single polycarbonate chamber; no refuge described.",
+          "confidence": "high"
+        },
+        "E3_bedding": {
+          "score": 0,
+          "value": "No",
+          "evidence": "equipped with a metal grid floor",
+          "confidence": "high"
+        },
+        "E4_nesting": {
+          "score": 0,
+          "value": "No",
+          "evidence": "No nesting material described in chamber.",
+          "confidence": "high"
+        },
+        "E5_enrichment": {
+          "score": 0,
+          "value": "No",
+          "evidence": "No enrichment objects described in chamber.",
+          "confidence": "high"
+        },
+        "E6_spatial": {
+          "score": 0,
+          "value": "Single open space",
+          "evidence": "single polycarbonate chamber (32 ×25 ×25 cm)",
+          "confidence": "high"
+        },
+        "E7_social_context": {
+          "score": 0,
+          "value": "Alone",
+          "evidence": "Mice tested individually in chambers (each system controlling four separate test chambers).",
+          "confidence": "high"
+        },
+        "E8_food_water": {
+          "score": 0,
+          "value": "No",
+          "evidence": "No food or water described in the test chamber.",
+          "confidence": "medium"
+        },
+        "raw_total": 0
+      },
+      "recording_duration": {
+        "D1_continuity": {
+          "score": 1,
+          "value": "Multiple discrete sessions",
+          "evidence": "Freezing recorded on Day 1 (acquisition), Day 2 (recall), Day 4 (novel stimulus) and Day 5 (Context B re-exposure).",
+          "confidence": "high"
+        },
+        "D2_session_duration": {
+          "score": 0,
+          "value": "<15 min",
+          "evidence": "freezing behavior was recorded for 8 min; Day 4: 5-min baseline + 3 min post-stimulus",
+          "confidence": "high"
+        },
+        "D3_recording_days": {
+          "score": 1,
+          "value": "2-7",
+          "evidence": "Recording on Days 1, 2, 4 and 5 (4 days).",
+          "confidence": "high"
+        },
+        "D4_baseline": {
+          "score": 1,
+          "value": "Yes",
+          "evidence": "Pre-drug freezing in the same paradigm/apparatus reported: Day 1 5-min baseline and shock-phase freezing, Day 2 trauma recall (Fig. 2), before Day 3 psilocybin.",
+          "confidence": "medium"
+        },
+        "D5_followup": {
+          "score": 1,
+          "value": "Yes",
+          "evidence": "On Day 4 (24 h later) ... On Day 5 (24 h later) — recordings 24 h and 48 h after psilocybin.",
+          "confidence": "high"
+        },
+        "D6_circadian": {
+          "score": 0,
+          "value": "No",
+          "evidence": "All sessions ≤ ~10 min.",
+          "confidence": "high"
+        },
+        "raw_total": 4
+      }
+    },
+    {
+      "assay_name": "Head-twitch response (HTR)",
+      "assay_description": "Mice with magnet ear tags placed individually in a monitoring chamber for 15 min (baseline HTR), then injected i.p. with psilocybin (0.3, 1.0, 2 mg/kg) or vehicle; HTRs recorded for 30 min via magnetometer signal pipeline with deep-learning scalogram classification. Data in Fig. S1.",
+      "experimental_conditions": {
+        "application_type": {
+          "value": "i.p.",
+          "evidence": "animals received (i.p.) psilocybin (0.3, 1.0 or 2 mg/kg) or vehicle",
+          "confidence": "high"
+        },
+        "setup_habituation": {
+          "value": "yes",
+          "evidence": "mice were placed individually into the monitoring chamber for 15 min to acclimate to the environment and establish baseline HTR",
+          "confidence": "medium"
+        },
+        "setup_restrain": {
+          "value": "no",
+          "evidence": "mice were placed individually into the monitoring chamber (freely moving)",
+          "confidence": "high"
+        },
+        "food_restriction": {
+          "value": "during",
+          "evidence": "No food described in monitoring chamber.",
+          "confidence": "low"
+        },
+        "water_restriction": {
+          "value": "during",
+          "evidence": "No water described in monitoring chamber.",
+          "confidence": "low"
+        },
+        "time_to_assay": {
+          "value": "acute_0to2h",
+          "value_minutes": 0,
+          "evidence": "Subsequently, animals received (i.p.) psilocybin (0.3, 1.0 or 2 mg/kg) or vehicle, and HTRs were recorded for 30 min.",
+          "confidence": "high"
+        }
+      },
+      "sample_size": {
+        "n_total": null,
+        "n_male": null,
+        "n_female": null,
+        "n_per_group_min": null,
+        "evidence": "not reported (data in supplementary Fig. S1, not visible)",
+        "confidence": "low"
+      },
+      "outcomes": {
+        "summary": "Psilocybin induced head twitches with an inverted dose-response, maximal at 1 mg/kg (Fig. S1); this dose was selected for the stress paradigm.",
+        "statistics": "",
+        "direction": "increase",
+        "dose_dependent": "yes",
+        "sex_dependent": "n/a",
+        "time_dependent": "n/a",
+        "evidence": "This dose was selected based on its inverted dose-response effect on HTR ... with maximal effects observed at 1 mg/kg (Fig. S1)",
+        "confidence": "medium"
+      },
+      "behavioural_complexity": {
+        "B1_num_measures": {
+          "score": 0,
+          "value": "1",
+          "evidence": "HTR count only.",
+          "confidence": "high"
+        },
+        "B2_temporal_dynamics": {
+          "score": 0,
+          "value": "No",
+          "evidence": "No within-session time course reported in main text.",
+          "confidence": "medium"
+        },
+        "B3_sequential_structure": {
+          "score": 0,
+          "value": "No",
+          "evidence": "No sequence analysis reported.",
+          "confidence": "high"
+        },
+        "B4_ethological": {
+          "score": 0,
+          "value": "No",
+          "evidence": "HTR is excluded as ethological per rubric.",
+          "confidence": "high"
+        },
+        "B5_social": {
+          "score": 0,
+          "value": "None",
+          "evidence": "mice were placed individually into the monitoring chamber",
+          "confidence": "high"
+        },
+        "B6_cognitive": {
+          "score": 0,
+          "value": "No",
+          "evidence": "No learning or memory component.",
+          "confidence": "high"
+        },
+        "B7_automated_classification": {
+          "score": 1,
+          "value": "Yes",
+          "evidence": "using our signal analysis pipeline in combination with a deep learning-based approach based on scalograms",
+          "confidence": "medium"
+        },
+        "B8_multivariate": {
+          "score": 0,
+          "value": "No",
+          "evidence": "No multivariate analysis reported.",
+          "confidence": "high"
+        },
+        "raw_total": 1
+      },
+      "environmental_complexity": {
+        "E1_environment_type": {
+          "score": 0,
+          "value": "Standard apparatus",
+          "evidence": "mice were placed individually into the monitoring chamber",
+          "confidence": "medium"
+        },
+        "E2_shelter": {
+          "score": 0,
+          "value": "No",
+          "evidence": "not reported",
+          "confidence": "low"
+        },
+        "E3_bedding": {
+          "score": 0,
+          "value": "No",
+          "evidence": "not reported",
+          "confidence": "low"
+        },
+        "E4_nesting": {
+          "score": 0,
+          "value": "No",
+          "evidence": "not reported",
+          "confidence": "low"
+        },
+        "E5_enrichment": {
+          "score": 0,
+          "value": "No",
+          "evidence": "not reported",
+          "confidence": "low"
+        },
+        "E6_spatial": {
+          "score": 0,
+          "value": "Single open space",
+          "evidence": "monitoring chamber",
+          "confidence": "medium"
+        },
+        "E7_social_context": {
+          "score": 0,
+          "value": "Alone",
+          "evidence": "mice were placed individually into the monitoring chamber",
+          "confidence": "high"
+        },
+        "E8_food_water": {
+          "score": 0,
+          "value": "No",
+          "evidence": "not reported",
+          "confidence": "low"
+        },
+        "raw_total": 0
+      },
+      "recording_duration": {
+        "D1_continuity": {
+          "score": 0,
+          "value": "Single session",
+          "evidence": "HTRs were recorded for 30 min",
+          "confidence": "medium"
+        },
+        "D2_session_duration": {
+          "score": 1,
+          "value": "15–60 min",
+          "evidence": "HTRs were recorded for 30 min",
+          "confidence": "high"
+        },
+        "D3_recording_days": {
+          "score": 0,
+          "value": "1",
+          "evidence": "Number of test days not explicitly reported; 'Testing occurred no more than once per week, with at least 7 days between sessions.'",
+          "confidence": "low"
+        },
+        "D4_baseline": {
+          "score": 1,
+          "value": "Yes",
+          "evidence": "placed individually into the monitoring chamber for 15 min to acclimate to the environment and establish baseline HTR",
+          "confidence": "high"
+        },
+        "D5_followup": {
+          "score": 0,
+          "value": "No",
+          "evidence": "Recording only in the 30 min after injection.",
+          "confidence": "high"
+        },
+        "D6_circadian": {
+          "score": 0,
+          "value": "No",
+          "evidence": "30-min session.",
+          "confidence": "high"
+        },
+        "raw_total": 2
+      }
+    }
+  ],
+  "judge_notes": [
+    "Merged deepseek4's separate 'Novel context auditory startle' (Day 4) and 'Context B re-exposure' (Day 5) assays with the Day 1-2 fear acquisition/recall phases into one freezing paradigm: same Video Freeze apparatus, same measured outcome (% freezing), phases of one protocol (per rubric, phases/timepoints = 1 assay), consistent with qwen and gemma4.",
+    "Overrode all candidates on B2 for the freezing paradigm: Fig. 2A analyses freezing across successive shocks within the Day 1 session and Table 1 analyses before vs after stimulus within the Day 4 session.",
+    "D4 baseline = Yes (medium): pre-drug freezing (Day 1 baseline/acquisition, Day 2 recall) in the same paradigm is reported in Fig. 2. D3 corrected to score 1 (4 recording days = 2-7 category); gemma4's score of 2 was inconsistent with its own category.",
+    "D5 follow-up = Yes: Context B sessions were 24 h and 48 h after psilocybin.",
+    "B1 set to 0 for both assays (single measure); gemma4's score of 1 was inconsistent with its value '1'.",
+    "HTR B7 kept at 1 (modal) for the deep-learning scalogram classifier, at medium confidence because the input is a magnetometer signal rather than video. setup_habituation 'yes' is modal although the 15-min period also served as the baseline recording.",
+    "HTR sample sizes are in supplementary Fig. S1, which is not visible, so they are null.",
+    "time_to_assay for the freezing paradigm = multiple (24 h and 48 h). time_dependent = yes because psilocybin had no effect on Day 4 but an interaction effect on Day 5; these sessions probed different constructs.",
+    "day_night_flipped = not_reported: a 9 a.m.-6 p.m. testing window does not specify light-cycle direction."
+  ],
+  "study_level_scores": {
+    "behavioural_complexity_max": 2.5,
+    "environmental_complexity_max": 0.0,
+    "recording_duration_max": 5.45,
+    "behavioural_complexity_mean": 1.88,
+    "environmental_complexity_mean": 0.0,
+    "recording_duration_mean": 4.09
+  },
+  "low_confidence_count": 10,
+  "judge_provider": "foundry",
+  "judge_model": "claude-opus-5-5",
+  "judge_effort": "high",
+  "judge_input_models": [
+    "qwen",
+    "deepseek4",
+    "gemma4"
+  ],
+  "scoring": {
+    "scored_at": "2026-12-04T05:16:00+00:00",
+    "ensemble": {
+      "qwen": "qwen3.5-397b-a17b",
+      "deepseek4": "deepseek-v4-flash-0731",
+      "gemma4": "gemma-4-31b-it"
+    },
+    "candidates": {
+      "qwen": "qwen3.5-397b-a17b",
+      "deepseek4": "deepseek-v4-flash-0731",
+      "gemma4": "gemma-4-31b-it"
+    },
+    "missing": [],
+    "judge": "claude-opus-5-5",
+    "judged_by": "claude-opus-5-5",
+    "judge_provider": "foundry",
+    "judge_effort": "high",
+    "declined_by": "",
+    "rubric": "5958a59b26",
+    "judge_rubric": "b88b1ef8be",
+    "code": "5b057698a2",
+    "setup_id": "a8f573ea",
+    "setup": "deepseek-v4-flash-0731 + gemma-4-31b-it + qwen3.5-397b-a17b | judge claude-opus-5-5 (high)"
+  },
+  "judge_usage": {
+    "input_tokens": 59863,
+    "output_tokens": 8889,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  }
+}
