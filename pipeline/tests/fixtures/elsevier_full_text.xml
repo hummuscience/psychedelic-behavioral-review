@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthetic article in the layout of Elsevier's Article Retrieval API
+     (view=FULL, text/xml). Not a real paper. -->
+<full-text-retrieval-response xmlns="http://www.elsevier.com/xml/svapi/article/dtd"
+    xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/"
+    xmlns:xocs="http://www.elsevier.com/xml/xocs/dtd" xmlns:ja="http://www.elsevier.com/xml/ja/dtd"
+    xmlns:ce="http://www.elsevier.com/xml/common/dtd" xmlns:sb="http://www.elsevier.com/xml/common/struct-bib/dtd"
+    xmlns:mml="http://www.w3.org/1998/Math/MathML">
+  <coredata>
+    <prism:doi>10.1016/j.neuint.2026.106285</prism:doi>
+    <dc:title>Psilocybin reduces marble burying in mice</dc:title>
+    <dc:description>Abstract from the metadata, not used when the article has its own.</dc:description>
+  </coredata>
+  <objects><object ref="gr1" type="IMAGE-THUMBNAIL">https://example.invalid/gr1.sml</object></objects>
+  <originalText>
+    <xocs:doc>
+      <xocs:meta><xocs:doi>10.1016/j.neuint.2026.106285</xocs:doi></xocs:meta>
+      <xocs:serial-item>
+        <ja:article docsubtype="fla" version="5.6">
+          <ja:item-info><ce:pii>S0197-0186(26)00123-4</ce:pii></ja:item-info>
+          <ce:floats>
+            <ce:table id="tbl1" frame="topbot">
+              <ce:label>Table 1</ce:label>
+              <ce:caption><ce:simple-para>Doses and <ce:italic>n</ce:italic> per group.</ce:simple-para></ce:caption>
+              <tgroup cols="3">
+                <colspec colname="col1"/><colspec colname="col2"/><colspec colname="col3"/>
+                <thead>
+                  <row><entry morerows="1">Group</entry><entry namest="col2" nameend="col3">Mice</entry></row>
+                  <row><entry>Dose (mg/kg)</entry><entry>n</entry></row>
+                </thead>
+                <tbody>
+                  <row><entry>Saline</entry><entry>0</entry><entry>12</entry></row>
+                  <row><entry>Psilocybin</entry><entry>1<ce:hsp sp="0.25"/>|<ce:hsp sp="0.25"/>3</entry><entry>12</entry></row>
+                </tbody>
+              </tgroup>
+              <ce:table-footnote><ce:label>a</ce:label><ce:note-para>Injected i.p.</ce:note-para></ce:table-footnote>
+            </ce:table>
+            <ce:figure id="fig2">
+              <ce:label>Fig. 2</ce:label>
+              <ce:caption><ce:simple-para>Marble burying over 30 min.</ce:simple-para></ce:caption>
+              <ce:link locator="gr2"/>
+            </ce:figure>
+          </ce:floats>
+          <ja:head>
+            <ce:dochead><ce:textfn>Research paper</ce:textfn></ce:dochead>
+            <ce:title>Psilocybin reduces marble burying in mice</ce:title>
+            <ce:author-group><ce:author><ce:given-name>A.</ce:given-name><ce:surname>Author</ce:surname></ce:author></ce:author-group>
+            <ce:abstract class="author-highlights">
+              <ce:section-title>Highlights</ce:section-title>
+              <ce:abstract-sec><ce:simple-para><ce:list>
+                <ce:list-item><ce:label>•</ce:label><ce:para>Psilocybin lowered burying.</ce:para></ce:list-item>
+                <ce:list-item><ce:label>•</ce:label><ce:para>The effect lasted a week.</ce:para></ce:list-item>
+              </ce:list></ce:simple-para></ce:abstract-sec>
+            </ce:abstract>
+            <ce:abstract class="author">
+              <ce:section-title>Abstract</ce:section-title>
+              <ce:abstract-sec><ce:section-title>Background</ce:section-title>
+                <ce:simple-para>Marble burying is a model of compulsive behaviour.</ce:simple-para></ce:abstract-sec>
+            </ce:abstract>
+            <ce:abstract class="graphical"><ce:section-title>Graphical abstract</ce:section-title>
+              <ce:abstract-sec><ce:simple-para>GRAPHICAL_ABSTRACT_TEXT</ce:simple-para></ce:abstract-sec></ce:abstract>
+          </ja:head>
+          <ja:body>
+            <ce:sections>
+              <ce:section id="s0005">
+                <ce:label>1</ce:label><ce:section-title>Introduction</ce:section-title>
+                <ce:para>Psychedelics act at 5-HT<ce:inf>2A</ce:inf> receptors (<ce:cross-ref refid="bib1">Smith, 2020</ce:cross-ref>).</ce:para>
+              </ce:section>
+              <ce:section id="s0010">
+                <ce:label>2</ce:label><ce:section-title>Methods</ce:section-title>
+                <ce:section id="s0015">
+                  <ce:label>2.1</ce:label><ce:section-title>Animals and drugs</ce:section-title>
+                  <ce:para>Male C57BL/6J mice received psilocybin (1 or 3<ce:hsp sp="0.25"/>mg<ce:hsp sp="0.25"/>kg<ce:sup>−1</ce:sup>, i.p.; <ce:cross-ref refid="tbl1">Table 1</ce:cross-ref>).<ce:float-anchor refid="tbl1"/></ce:para>
+                  <ce:para>Tests were run in this order:<ce:list>
+                    <ce:list-item><ce:label>1.</ce:label><ce:para>open field on day 1;</ce:para></ce:list-item>
+                    <ce:list-item><ce:label>2.</ce:label><ce:para>marble burying on day 8.</ce:para></ce:list-item>
+                  </ce:list></ce:para>
+                  <ce:para>An example of the arena is shown below.<ce:display>
+                    <ce:figure id="fig1"><ce:label>Fig. 1</ce:label>
+                      <ce:caption><ce:simple-para>The marble-burying arena.</ce:simple-para></ce:caption></ce:figure>
+                  </ce:display></ce:para>
+                </ce:section>
+              </ce:section>
+            </ce:sections>
+            <ce:acknowledgment><ce:section-title>Acknowledgements</ce:section-title><ce:para>Thanks.</ce:para></ce:acknowledgment>
+          </ja:body>
+          <ja:tail>
+            <ce:appendices>
+              <ce:section id="s0050"><ce:label>Appendix A</ce:label><ce:section-title>Supplementary methods</ce:section-title>
+                <ce:para>Video was scored blind to treatment.</ce:para></ce:section>
+            </ce:appendices>
+            <ce:bibliography><ce:section-title>References</ce:section-title>
+              <ce:bibliography-sec><ce:bib-reference id="bib1"><ce:label>Smith, 2020</ce:label>
+                <ce:other-ref><ce:textref>REFERENCE_TEXT_SHOULD_NOT_APPEAR</ce:textref></ce:other-ref>
+              </ce:bib-reference></ce:bibliography-sec>
+            </ce:bibliography>
+          </ja:tail>
+        </ja:article>
+      </xocs:serial-item>
+    </xocs:doc>
+  </originalText>
+</full-text-retrieval-response>
