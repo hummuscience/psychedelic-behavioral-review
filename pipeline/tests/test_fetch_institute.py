@@ -147,6 +147,7 @@ def test_elsevier_xml_becomes_markdown():
     for part in ["# Psilocybin reduces marble burying in mice",
                  "## Highlights", "• Psilocybin lowered burying.",
                  "## Abstract", "### Background",
+                 "## Plain Language Summary\n\nWe tested a drug in mice.",
                  "## 1 Introduction", "5-HT2A receptors (Smith, 2020).",
                  "## 2 Methods", "### 2.1 Animals and drugs",
                  "psilocybin (1 or 3 mg kg−1, i.p.; Table 1).",
@@ -163,6 +164,13 @@ def test_elsevier_xml_becomes_markdown():
                      "Abstract from the metadata", "Thanks."]:
         assert left_out not in md
     assert md.count("**Table 1") == 1 and md.count("**Fig. 1.**") == 1
+    assert md.count("## Abstract") == 1
+    assert "## Appendix B Supplementary data\n\nSupplementary data can be found online." in md
+    assert md.count("## Appendix B") == 1
+    assert "## Main text" not in md
+    untitled = FULL_XML.replace(b"<ce:label>1</ce:label><ce:section-title>Introduction</ce:section-title>", b"")
+    md = fi.elsevier_xml_to_markdown(untitled)
+    assert "We tested a drug in mice.\n\n## Main text\n\nPsychedelics act at" in md
     assert fi.elsevier_xml_to_markdown(META_XML) is None   # metadata only: not entitled
 
 

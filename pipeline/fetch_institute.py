@@ -431,17 +431,24 @@ def elsevier_xml_to_markdown(xml: bytes) -> str | None:
     abstracts = [d for d in head.iter() if _local(d.tag) == "abstract"
                  and d.get("class") != "graphical"] if head is not None else []
     for ab in abstracts:
-        heading = _kid(ab, "section-title")
+        heading, secs = _kid(ab, "section-title"), _kids(ab, "abstract-sec")
+        if heading is None and len(secs) == 1 and _kid(secs[0], "section-title") is not None:
+            md.section(secs[0], 1)  # e.g. a plain-language summary: its own title
+            continue
         md.lines += [f"## {_inline(heading) if heading is not None else 'Abstract'}", ""]
         md.blocks(ab, 1)
     desc = next((d for d in root.iter()
                  if d.tag == "{http://purl.org/dc/elements/1.1/}description"), None)
     if not abstracts and desc is not None and _inline(desc):
         md.lines += ["## Abstract", "", _inline(desc), ""]
+    start = len(md.lines)
     if body is not None:
         md.blocks(body, 0)
     else:
         md.lines += [raw_text, ""]
+    first = next((x for x in md.lines[start:] if x.strip()), "#")
+    if not first.startswith("#"):  # untitled introduction: don't let it run on from the abstract
+        md.lines[start:start] = ["## Main text", ""]
     for app in [d for d in article.iter() if _local(d.tag) == "appendices"]:
         md.blocks(app, 0)
     rest = [f for fid, f in floats.items() if fid not in md.done]
@@ -449,7 +456,14 @@ def elsevier_xml_to_markdown(xml: bytes) -> str | None:
         md.lines += ["## Figures and tables", ""]
         for f in rest:
             md.float_(f)
-    return re.sub(r"\n{3,}", "\n\n", "\n".join(md.lines)).strip() + "\n"
+    out = []
+    for line in md.lines:
+        # Elsevier XML can hold a section twice (online and print versions):
+        # drop a heading that repeats the one just before it.
+        if line.startswith("#") and line == next((x for x in reversed(out) if x.strip()), None):
+            continue
+        out.append(line)
+    return re.sub(r"\n{3,}", "\n\n", "\n".join(out)).strip() + "\n"
 
 
 def markdown_stats(md: str) -> str:
