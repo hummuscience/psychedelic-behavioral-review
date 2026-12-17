@@ -155,7 +155,9 @@ def test_taken_stems_cover_original_search_records() -> None:
     from fetch_pdfs import taken_stems
     taken = taken_stems()
     assert "cavallaro2026" in taken  # only a PRISMA record, no PDF
-    assert assign_stem("Cavallaro N et al.", "2026", taken) == "cavallaro2026b"
+    before = set(taken)
+    stem = assign_stem("Cavallaro N et al.", "2026", taken)
+    assert stem.startswith("cavallaro2026") and stem not in before
 
 
 # ── Reviews, news, letters: excluded before a PDF is fetched ────────────────
@@ -568,7 +570,11 @@ def test_provenance_table_covers_every_scored_paper(data_copy: Path) -> None:
                    capture_output=True)
     rows = list(csv.DictReader((data_copy / "data/scoring_provenance.csv").open()))
     n = len(list((data_copy / "data/results_v2_full_consensus").glob("*.json")))
-    assert len(rows) == n and {r["setup"] for r in rows} == {"v2 (published)"}
+    reg = json.loads((data_copy / "data/paper_registry.json").read_text())
+    monthly = {s for s, e in reg.items() if e.get("match_via") == "monthly_update"}
+    assert len(rows) == n
+    assert {r["setup"] for r in rows if r["stem"] not in monthly} == {"v2 (published)"}
+    assert all(r["setup"] != "v2 (published)" for r in rows if r["stem"] in monthly)
 
 
 def test_rescore_comparison(data_copy: Path) -> None:
@@ -674,11 +680,38 @@ def test_inbox_files_are_matched_by_doi_or_title(tmp_path: Path, monkeypatch) ->
         "cybin affects spontaneous behaviors in rats\nin a dose-dependent manner\nA. Author")
     pdf("111_supp.pdf", "named by hand already")
     pdf("mmc1.pdf", "Supplementary Table S1")
+    (inbox / "111.md").write_text("# Full text from the publisher\n")
     out = fp.match_inbox(rows)
     assert sorted(out["matched"]) == [("1-s2.0-S0278584626001234-main.pdf", "111.pdf"),
                                       ("download (3).pdf", "222.pdf")]
     assert out["unmatched"] == ["mmc1.pdf"]
-    assert {p.name for p in inbox.iterdir()} == {"111.pdf", "222.pdf", "111_supp.pdf", "mmc1.pdf"}
+    assert {p.name for p in inbox.iterdir()} == {"111.pdf", "222.pdf", "111_supp.pdf", "mmc1.pdf",
+                                                 "111.md"}
+
+
+def test_publisher_full_text_in_the_inbox_replaces_docling(data_copy: Path) -> None:
+    # fetch_institute.py puts Elsevier's full text (XML as markdown) next to a
+    # PDF that is only the first page; a first-page PDF alone isn't accepted.
+    _add_search_row(data_copy, "99999992", "Psilocybin changes behaviour in mice.",
+                    "10.1016/j.test.2026.000001")
+    _add_search_row(data_copy, "99999993", "Psilocybin changes other behaviour in rats.",
+                    "10.1016/j.test.2026.000002")
+    inbox = data_copy / "work" / "inbox"
+    inbox.mkdir(parents=True)
+    first_page = b"%PDF-1.7\n" + b"p" * 5_000
+    text = "# Psilocybin changes behaviour in mice\n\n## 2 Methods\n\nMice got psilocybin.\n"
+    (inbox / "99999992.pdf").write_bytes(first_page)
+    (inbox / "99999992.md").write_text(text)
+    (inbox / "99999993.pdf").write_bytes(first_page)
+    run("fetch_pdfs.py", data_copy, "--offline")
+    reg = json.loads((data_copy / "data/paper_registry.json").read_text())
+    stem = next(k for k, v in reg.items() if v.get("pmid") == "99999992")
+    assert reg[stem]["text_source"] == "publisher_xml"
+    assert (data_copy / f"work/pdfs/{stem}.docling.md").read_text() == text
+    inv = {r["stem"]: r for r in csv.DictReader(open(data_copy / "data/pdf_inventory.csv",
+                                                     encoding="utf-8"))}
+    assert inv[stem]["has_docling_md"] == "True"
+    assert not any(v.get("pmid") == "99999993" for v in reg.values())
 
 
 # ── Model output that strays from the schema is repaired, not fatal ─────────

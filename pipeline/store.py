@@ -8,7 +8,8 @@ WORK_DIR itself is the store (for running on your own machine).
 
 Layout on the remote mirrors WORK_DIR:
 
-    inbox/                      PDFs you add by hand: <pmid>.pdf, <pmid>_supp.pdf
+    inbox/                      PDFs you add by hand: <pmid>.pdf, <pmid>_supp.pdf;
+                                <pmid>.md full text from fetch_institute.py
     pdfs/                       <stem>.pdf and <stem>.docling.md
     pdfs_supplementary/         <stem>_supp.pdf / .docx
     results_v2_full_compare/    <model>/<stem>.json candidate scores
@@ -89,7 +90,7 @@ def rename_inbox(old: str, new: str) -> None:
 def clear_inbox(pmids: list[str]) -> None:
     """Remove inbox files that have been filed under a stem (after push)."""
     for pmid in pmids:
-        for name in (f"{pmid}.pdf", f"{pmid}_supp.pdf", f"{pmid}_supp.docx"):
+        for name in (f"{pmid}.pdf", f"{pmid}.md", f"{pmid}_supp.pdf", f"{pmid}_supp.docx"):
             local = WORK_DIR / "inbox" / name
             if enabled():
                 subprocess.run(["rclone", "deletefile", _remote(f"inbox/{name}")],

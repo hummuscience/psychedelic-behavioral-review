@@ -384,7 +384,10 @@ def write_reports(today: date, search: dict, fetched: dict, scored: list[str],
     lines += ["", "## Still in progress"]
     if not scoring_ran:
         lines.append("Scoring was skipped this run (no API keys, or `--skip-scoring`).")
-    lines.append(f"- PDFs retrieved this run: {len(fetched['fetched'])}")
+    from_xml = sum(1 for f in fetched["fetched"] if f.get("text_source"))
+    lines.append(f"- PDFs retrieved this run: {len(fetched['fetched'])}"
+                 + (f" ({from_xml} with the publisher's full-text XML as their text, so "
+                    "their PDF may be only the first page)" if from_xml else ""))
     lines.append(f"- Papers with a PDF but no consensus yet (retried next run): "
                  f"{len(unfinished)}" + (f" — {', '.join(f'`{s}`' for s in unfinished)}"
                                          if unfinished else ""))

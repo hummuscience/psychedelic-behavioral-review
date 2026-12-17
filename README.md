@@ -170,9 +170,14 @@ workflow's second monthly run (on the 6th) picks them up.
 
 - **Routes:** Wiley's TDM API (`WILEY_TDM_TOKEN`; free token from Wiley's text
   and data mining page, works only from a subscribing institute's IP range) and
-  Elsevier's Article Retrieval API (`ELSEVIER_API_KEY`; full-text access must be
-  requested from Elsevier API Support). Other publishers' papers stay on the
-  manual list: their licences don't allow scripted downloading.
+  Elsevier's Article Retrieval API (`ELSEVIER_API_KEY` from dev.elsevier.com;
+  full-text access must be requested from Elsevier API Support, and works only
+  from the institute network, not over VPN). Elsevier licenses full text as XML,
+  not PDF, so for Elsevier papers it uploads `<pmid>.md` (the XML's text as
+  markdown, which the pipeline reads instead of converting the PDF with Docling)
+  plus `<pmid>.pdf`, which without a PDF licence is only the first page. Other
+  publishers' papers stay on the manual list: their licences don't allow
+  scripted downloading.
 - **Needs:** Python 3.8+, nothing else to install. If the system `python3` is
   older (3.6 fails with a SyntaxError), use a newer interpreter, e.g.
   `/opt/conda/bin/python3`, in the commands and the crontab line below.
@@ -182,7 +187,8 @@ workflow's second monthly run (on the 6th) picks them up.
   `WILEY_TDM_TOKEN`, optional `ELSEVIER_API_KEY`, and the share-link
   `STORE_WEBDAV_URL` / `STORE_WEBDAV_USER` / `STORE_WEBDAV_PASSWORD`.
 - **Try it:** `python3 pipeline/fetch_institute.py --check` (shows this
-  computer's public IP, tests the inbox and a sample download), then
+  computer's public IP, tests the inbox and a sample download; for Elsevier it
+  saves the converted text in `~/.cache/psychedelic-review/` to look at), then
   `--dry-run`, then a normal run.
 - **Schedule:** e.g. a crontab line for the 4th of each month:
   `17 6 4 * * cd ~/psychedelic-behavioral-review && git pull -q && python3 pipeline/fetch_institute.py >> ~/fetch_institute.log 2>&1`

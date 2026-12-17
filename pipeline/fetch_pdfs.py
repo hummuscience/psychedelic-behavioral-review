@@ -11,8 +11,11 @@ Which records:
 Where from, in order:
   1. the inbox: WORK_DIR/inbox/<pmid>.pdf, a PDF you put there by hand (for
      paywalled papers). <pmid>_supp.pdf or .docx is taken as the supplement.
-     The inbox is checked for every row in the search CSV, including ones from
-     the original search that were never retrieved.
+     <pmid>.md, if there, is the paper's full text from the publisher (Elsevier
+     XML, via fetch_institute.py) and is used instead of converting the PDF,
+     which may then be just the first page. The inbox is checked for every row
+     in the search CSV, including ones from the original search that were
+     never retrieved.
   2. open-access copies: OpenAlex, then Unpaywall (only if UNPAYWALL_EMAIL is
      set), then Europe PMC / PMC.
 
@@ -229,7 +232,7 @@ def _append_csv(path: Path, fields: list[str], rows: list[dict]) -> None:
 
 
 DOI_RE = re.compile(r"10\.\d{4,9}/[^\s\"<>]+", re.I)
-INBOX_NAME_RE = re.compile(r"^\d+(_supp)?\.(pdf|docx)$", re.I)
+INBOX_NAME_RE = re.compile(r"^\d+((_supp)?\.(pdf|docx)|\.md)$", re.I)
 SUPP_NAME_RE = re.compile(r"supp|suppl|mmc\d|supporting|appendix", re.I)
 
 
@@ -302,11 +305,15 @@ def run(today: date | None = None, offline: bool = False) -> dict:
     fetched, missing, inventory_rows = [], [], []
     for r in todo:
         pmid, doi = r["pmid"].strip(), r["doi"].strip().lower()
-        inbox_pdf = INBOX_DIR / f"{pmid}.pdf"
+        inbox_pdf, inbox_md = INBOX_DIR / f"{pmid}.pdf", INBOX_DIR / f"{pmid}.md"
+        # Publisher full text: the PDF next to it may be just the first page.
+        has_text = inbox_md.exists() and inbox_md.stat().st_size > 0
         data, source = None, ""
-        if inbox_pdf.exists() and _is_pdf(inbox_pdf.read_bytes()[:MIN_PDF_BYTES * 50]):
-            data, source = inbox_pdf.read_bytes(), "inbox"
-        elif not offline and r["_why"] != "inbox":
+        if inbox_pdf.exists():
+            pdf = inbox_pdf.read_bytes()
+            if _is_pdf(pdf) or (has_text and pdf[:5] == b"%PDF-"):
+                data, source = pdf, "inbox"
+        if data is None and not offline and r["_why"] != "inbox":
             data, source, _ = find_open_access(pmid, doi)
         if data is None:
             missing.append({"pmid": pmid, "doi": doi, "title": r["title"],
@@ -318,6 +325,10 @@ def run(today: date | None = None, offline: bool = False) -> dict:
 
         stem = assign_stem(r["authors_short"], r["year"], taken)
         (PDF_DIR / f"{stem}.pdf").write_bytes(data)
+        text_source = None
+        if has_text and source == "inbox":
+            shutil.copyfile(inbox_md, PDF_DIR / f"{stem}.docling.md")  # skips Docling
+            text_source = "publisher_xml"
         has_supp = False
         for ext in (".pdf", ".docx"):
             supp = INBOX_DIR / f"{pmid}_supp{ext}"
@@ -335,11 +346,14 @@ def run(today: date | None = None, offline: bool = False) -> dict:
             "item_type": "journalArticle", "pdf_path": f"pdfs/{stem}.pdf",
             "match_via": "monthly_update", "added": today.isoformat(), "pdf_source": source,
         }
-        inventory_rows.append({"stem": stem, "folder": "pdfs", "has_docling_md": "False",
+        if text_source:
+            registry[stem]["text_source"] = text_source
+        inventory_rows.append({"stem": stem, "folder": "pdfs",
+                               "has_docling_md": str(bool(text_source)),
                                "has_supplementary": str(has_supp)})
         fetched.append({"stem": stem, "pmid": pmid, "doi": doi, "title": r["title"],
                         "authors_short": r["authors_short"], "year": r["year"],
-                        "source": source, "why": r["_why"]})
+                        "source": source, "why": r["_why"], "text_source": text_source})
 
     REGISTRY_JSON.write_text(json.dumps(registry, indent=2, ensure_ascii=False))
     _append_csv(PDF_INVENTORY_CSV, ["stem", "folder", "has_docling_md", "has_supplementary"],
