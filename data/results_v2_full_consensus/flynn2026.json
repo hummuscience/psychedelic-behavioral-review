@@ -1,0 +1,903 @@
+{
+  "study_id": "Flynn2026",
+  "doi": "10.1016/j.pnpbp.2026.112041",
+  "species": "mouse",
+  "strain": "C57BL/6J",
+  "age": {
+    "value": "adolescent",
+    "age_min_days": 28,
+    "age_max_days": 60,
+    "evidence": "C57BL/6 J male and female mice were purchased from Jackson Laboratory (#000664) to arrive at postnatal day (P) 21... Beginning on P28, animals assigned to the UCMS condition were subjected to one of seven possible stressors each day for 28 days (P28 to P56).",
+    "confidence": "medium"
+  },
+  "sex": {
+    "value": "both",
+    "n_male": 40,
+    "n_female": 40,
+    "evidence": "Groups resulting from drug randomization were (1) UCMS-Saline, (2) UCMS-Psilocybin, (3) Control-Saline, and (4) Control-Psilocybin (n = 20 per group, 10 males and 10 females, respectively).",
+    "confidence": "high"
+  },
+  "psychedelic": "Psilocybin",
+  "dosing": [
+    {
+      "compound": "Psilocybin",
+      "doses_mg_per_kg": [
+        1.0
+      ],
+      "doses_raw": "1.0 mg/kg psilocybin or an equivalent volume of saline",
+      "vehicle": "saline",
+      "route": "i.p.",
+      "schedule": "acute",
+      "evidence": "Psilocybin... was dissolved to 0.2 mg/ml in saline solution (0.9% NaCl). A single intraperitoneal (i.p.) dose of 1.0 mg/kg psilocybin or an equivalent volume of saline was administered on the day that Pre-Dose SPT concluded.",
+      "confidence": "high"
+    }
+  ],
+  "housing_conditions": {
+    "handling": {
+      "value": "not_reported",
+      "evidence": "No handling habituation protocol described; mice were only weighed approximately every 3 days.",
+      "confidence": "low"
+    },
+    "group_housing": {
+      "value": "no",
+      "evidence": "All animals were housed with littermates (n = 5 per cage)... At the conclusion of the UCMS or Control period, animals were separated into single-housed cages in order to permit accurate calculation of sucrose preference at the single animal level. (Single-housed during behavioural testing.)",
+      "confidence": "high"
+    },
+    "day_night_flipped": {
+      "value": "not_reported",
+      "evidence": "maintained under standard housing conditions (12-h light/dark cycle...)... 3CSP testing was completed during the animals' active phase (dark cycle). Whether the cycle was reversed is not stated.",
+      "confidence": "medium"
+    },
+    "enrichment_housing": {
+      "value": "yes",
+      "evidence": "Stressors included: (1) wet cage, in which animals were placed in a cage without bedding or enrichment...; (4) empty cage, in which all bedding and enrichment was removed from the cage — implies home cages contained enrichment.",
+      "confidence": "medium"
+    }
+  },
+  "assays": [
+    {
+      "assay_name": "Sucrose Preference Test",
+      "assay_description": "24-h two-bottle choice (water vs 1% sucrose) in single-housed cages, bottles swapped at 12 h; conducted pre-dose (Day -1) and 24 h post-dose (Day +1); sucrose preference percentage and SPP change calculated.",
+      "experimental_conditions": {
+        "application_type": {
+          "value": "i.p.",
+          "evidence": "A single intraperitoneal (i.p.) dose of 1.0 mg/kg psilocybin or an equivalent volume of saline was administered.",
+          "confidence": "high"
+        },
+        "setup_habituation": {
+          "value": "yes",
+          "evidence": "animals were first habituated to the two-bottle paradigm by the addition of a second water bottle for a minimum of three days. Twenty-four hours before the first SPT, both bottles were filled with 1% sucrose solution for four hours to habituate animals to the solution.",
+          "confidence": "high"
+        },
+        "setup_restrain": {
+          "value": "no",
+          "evidence": "Test conducted in single-housed cages with free access to bottles; no restraint described.",
+          "confidence": "high"
+        },
+        "food_restriction": {
+          "value": "no",
+          "evidence": "animals were not subjected to food or water deprivation prior to initiation of the SPT; food and water available ad libitum.",
+          "confidence": "high"
+        },
+        "water_restriction": {
+          "value": "no",
+          "evidence": "animals were not subjected to food or water deprivation prior to initiation of the SPT... presented with a bottle of water and a bottle of 1% sucrose solution.",
+          "confidence": "high"
+        },
+        "time_to_assay": {
+          "value": "multiple",
+          "value_minutes": 1440,
+          "evidence": "the day before drug administration and again 24 h after drug administration (Pre-Dose and Post-Dose SPT).",
+          "confidence": "high"
+        }
+      },
+      "sample_size": {
+        "n_total": 70,
+        "n_male": 40,
+        "n_female": 30,
+        "n_per_group_min": 8,
+        "evidence": "Final Pre-Dose SPT and SPP Change analyses included n = 26 UCMS mice (n = 8 females, 18 males) and n = 37 Control mice (n = 19 females, 18 males). Final Post-Dose SPT analyses included n = 30 UCMS mice (n = 10 females, 20 males) and n = 40 Control mice (n = 20 females, 20 males).",
+        "confidence": "medium"
+      },
+      "outcomes": {
+        "summary": "UCMS reduced pre-dose sucrose preference in males but not females. After a single 1.0 mg/kg psilocybin or saline injection, psilocybin had no significant effect on post-dose SPP or SPP change; UCMS-Saline mice had higher post-dose SPP than Control-Saline mice.",
+        "statistics": "Pre-Dose SPP: Stress×Sex F(1,59)=6.729, p=0.012; UCMS vs Control males p=0.045. Post-Dose SPP: Treatment×Stress F(1,62)=5.0002, p=0.029; UCMS-Saline vs Control-Saline p=0.040. SPP Change: Sex F(1,55)=1.3162, p=0.256; Stress F(1,55)=1.6654, p=0.202; Treatment F(1,55)=0.5367, p=0.467.",
+        "direction": "no_effect",
+        "dose_dependent": "n/a",
+        "sex_dependent": "no",
+        "time_dependent": "n/a",
+        "evidence": "Three-way ANOVA testing revealed no significant effects of Sex (F(1,55) = 1.3162, p = 0.256), Stress Status (F(1,55) = 1.6654, p = 0.202), or Treatment (F(1,55) = 0.5367, p = 0.467) on SPP Change.",
+        "confidence": "high"
+      },
+      "behavioural_complexity": {
+        "B1_num_measures": {
+          "score": 1,
+          "value": "2-3",
+          "evidence": "Sucrose preference percentage (SPP) was calculated... Sucrose preference change (SPP Change) was calculated as (post-dose SPP) – (pre-dose SPP).",
+          "confidence": "high"
+        },
+        "B2_temporal_dynamics": {
+          "score": 0,
+          "value": "No",
+          "evidence": "Only total 24-h consumption analysed; no within-session time course.",
+          "confidence": "high"
+        },
+        "B3_sequential_structure": {
+          "score": 0,
+          "value": "No",
+          "evidence": "No sequence/transition analysis reported.",
+          "confidence": "high"
+        },
+        "B4_ethological": {
+          "score": 0,
+          "value": "No",
+          "evidence": "The amount of liquid consumed from each bottle was calculated — consumption measure, not scored ethological acts.",
+          "confidence": "high"
+        },
+        "B5_social": {
+          "score": 0,
+          "value": "None",
+          "evidence": "animals were separated into single-housed cages.",
+          "confidence": "high"
+        },
+        "B6_cognitive": {
+          "score": 0,
+          "value": "No",
+          "evidence": "Innate preference; no learning requirement.",
+          "confidence": "high"
+        },
+        "B7_automated_classification": {
+          "score": 0,
+          "value": "No",
+          "evidence": "Bottles were weighed; no computational behavioural classification.",
+          "confidence": "high"
+        },
+        "B8_multivariate": {
+          "score": 0,
+          "value": "No",
+          "evidence": "Data were analyzed using ANOVA; no multivariate analysis.",
+          "confidence": "high"
+        },
+        "raw_total": 1
+      },
+      "environmental_complexity": {
+        "E1_environment_type": {
+          "score": 1,
+          "value": "Home cage",
+          "evidence": "animals were separated into single-housed cages... the animals were presented with a bottle of water and a bottle of 1% sucrose solution.",
+          "confidence": "medium"
+        },
+        "E2_shelter": {
+          "score": 0,
+          "value": "No",
+          "evidence": "not reported",
+          "confidence": "low"
+        },
+        "E3_bedding": {
+          "score": 1,
+          "value": "Yes",
+          "evidence": "Housing cages contained sawdust bedding ('dampened sawdust, in which ... water was poured into the cage with sawdust bedding'); SPT conducted in housing cages.",
+          "confidence": "medium"
+        },
+        "E4_nesting": {
+          "score": 0,
+          "value": "No",
+          "evidence": "not reported",
+          "confidence": "low"
+        },
+        "E5_enrichment": {
+          "score": 0,
+          "value": "No",
+          "evidence": "not reported for single-housed SPT cages",
+          "confidence": "low"
+        },
+        "E6_spatial": {
+          "score": 0,
+          "value": "Single open space",
+          "evidence": "single-housed cages; no compartments described.",
+          "confidence": "medium"
+        },
+        "E7_social_context": {
+          "score": 0,
+          "value": "Alone",
+          "evidence": "animals were separated into single-housed cages.",
+          "confidence": "high"
+        },
+        "E8_food_water": {
+          "score": 1,
+          "value": "Yes",
+          "evidence": "presented with a bottle of water and a bottle of 1% sucrose solution; animals were not subjected to food or water deprivation.",
+          "confidence": "high"
+        },
+        "raw_total": 3
+      },
+      "recording_duration": {
+        "D1_continuity": {
+          "score": 1,
+          "value": "Multiple discrete sessions",
+          "evidence": "the day before drug administration and again 24 h after drug administration.",
+          "confidence": "high"
+        },
+        "D2_session_duration": {
+          "score": 3,
+          "value": ">6 h",
+          "evidence": "animals underwent a 24-h sucrose preference test (SPT).",
+          "confidence": "high"
+        },
+        "D3_recording_days": {
+          "score": 1,
+          "value": "2-7",
+          "evidence": "Pre-Dose SPT (Day -1) and Post-Dose SPT (Day +1).",
+          "confidence": "high"
+        },
+        "D4_baseline": {
+          "score": 1,
+          "value": "Yes",
+          "evidence": "Pre-Dose SPT conducted before drug administration with data reported.",
+          "confidence": "high"
+        },
+        "D5_followup": {
+          "score": 1,
+          "value": "Yes",
+          "evidence": "Twenty-four hours after drug administration, animals underwent a repeat 24-h SPT (Post-Dosing SPT).",
+          "confidence": "high"
+        },
+        "D6_circadian": {
+          "score": 1,
+          "value": "Yes",
+          "evidence": "24-h test session.",
+          "confidence": "high"
+        },
+        "raw_total": 8
+      }
+    },
+    {
+      "assay_name": "Head Twitch Response",
+      "assay_description": "Video recording for at least 30 min after i.p. 1.0 mg/kg psilocybin or saline; head twitches in first 10 min counted manually by blinded experimenter.",
+      "experimental_conditions": {
+        "application_type": {
+          "value": "i.p.",
+          "evidence": "A single intraperitoneal (i.p.) dose of 1.0 mg/kg psilocybin or an equivalent volume of saline was administered.",
+          "confidence": "high"
+        },
+        "setup_habituation": {
+          "value": "not_reported",
+          "evidence": "Animals were moved into the behavior room at least one hour prior to the start of drug administration for acclimation — room acclimation only.",
+          "confidence": "medium"
+        },
+        "setup_restrain": {
+          "value": "no",
+          "evidence": "HTR was monitored via videorecording; no restraint described.",
+          "confidence": "medium"
+        },
+        "food_restriction": {
+          "value": "during",
+          "evidence": "Observation apparatus not described; no food mentioned during recording.",
+          "confidence": "medium"
+        },
+        "water_restriction": {
+          "value": "during",
+          "evidence": "Observation apparatus not described; no water mentioned during recording.",
+          "confidence": "medium"
+        },
+        "time_to_assay": {
+          "value": "acute_0to2h",
+          "value_minutes": 0,
+          "evidence": "The first 10 min immediately following dosing were retained and scored for HTR.",
+          "confidence": "high"
+        }
+      },
+      "sample_size": {
+        "n_total": 60,
+        "n_male": 20,
+        "n_female": 40,
+        "n_per_group_min": 10,
+        "evidence": "Final HTR analyses included n = 30 UCMS mice (n = 20 females, n = 10 males) and n = 30 Control mice (n = 20 females, n = 10 males).",
+        "confidence": "medium"
+      },
+      "outcomes": {
+        "summary": "Psilocybin (1.0 mg/kg) significantly increased head twitches in the first 10 min after dosing compared to saline, independent of sex or stress status.",
+        "statistics": "Welch's ANOVA: psilocybin vs saline F(1,40.4)=149, p<0.001; Sex (saline) F(1,25.5)=0.0335, p=0.856; Sex (psilocybin) F(1,26.1)=0.741, p=0.397; Stress (saline) F(1,18.6)=0.0102, p=0.921; Stress (psilocybin) F(1,25.7)=4.08, p=0.054.",
+        "direction": "increase",
+        "dose_dependent": "n/a",
+        "sex_dependent": "no",
+        "time_dependent": "n/a",
+        "evidence": "Welch's one-way ANOVA showed that HTR was significantly increased in psilocybin-treated mice compared to saline-treated mice (F(1,40.4) = 149, p < 0.001).",
+        "confidence": "high"
+      },
+      "behavioural_complexity": {
+        "B1_num_measures": {
+          "score": 0,
+          "value": "1",
+          "evidence": "number of head twitches within the first 10 min after dosing were compared between groups.",
+          "confidence": "high"
+        },
+        "B2_temporal_dynamics": {
+          "score": 0,
+          "value": "No",
+          "evidence": "Single 10-min total count; no time-course.",
+          "confidence": "high"
+        },
+        "B3_sequential_structure": {
+          "score": 0,
+          "value": "No",
+          "evidence": "not reported",
+          "confidence": "high"
+        },
+        "B4_ethological": {
+          "score": 0,
+          "value": "No",
+          "evidence": "HTR is explicitly excluded as ethological per rubric.",
+          "confidence": "high"
+        },
+        "B5_social": {
+          "score": 0,
+          "value": "None",
+          "evidence": "No social component.",
+          "confidence": "high"
+        },
+        "B6_cognitive": {
+          "score": 0,
+          "value": "No",
+          "evidence": "No learning component.",
+          "confidence": "high"
+        },
+        "B7_automated_classification": {
+          "score": 0,
+          "value": "No",
+          "evidence": "HTR was later quantified by an experimenter blinded to treatment conditions.",
+          "confidence": "high"
+        },
+        "B8_multivariate": {
+          "score": 0,
+          "value": "No",
+          "evidence": "Univariate Welch's ANOVA only.",
+          "confidence": "high"
+        },
+        "raw_total": 0
+      },
+      "environmental_complexity": {
+        "E1_environment_type": {
+          "score": 0,
+          "value": "Standard apparatus",
+          "evidence": "not reported; observation setup not described.",
+          "confidence": "low"
+        },
+        "E2_shelter": {
+          "score": 0,
+          "value": "No",
+          "evidence": "not reported",
+          "confidence": "low"
+        },
+        "E3_bedding": {
+          "score": 0,
+          "value": "No",
+          "evidence": "not reported",
+          "confidence": "low"
+        },
+        "E4_nesting": {
+          "score": 0,
+          "value": "No",
+          "evidence": "not reported",
+          "confidence": "low"
+        },
+        "E5_enrichment": {
+          "score": 0,
+          "value": "No",
+          "evidence": "not reported",
+          "confidence": "low"
+        },
+        "E6_spatial": {
+          "score": 0,
+          "value": "Single open space",
+          "evidence": "not reported",
+          "confidence": "low"
+        },
+        "E7_social_context": {
+          "score": 0,
+          "value": "Alone",
+          "evidence": "not reported",
+          "confidence": "low"
+        },
+        "E8_food_water": {
+          "score": 0,
+          "value": "No",
+          "evidence": "not reported",
+          "confidence": "low"
+        },
+        "raw_total": 0
+      },
+      "recording_duration": {
+        "D1_continuity": {
+          "score": 0,
+          "value": "Single session",
+          "evidence": "monitored via videorecording for at least 30 min or until HTR subsided.",
+          "confidence": "high"
+        },
+        "D2_session_duration": {
+          "score": 1,
+          "value": "15–60 min",
+          "evidence": "monitored via videorecording for at least 30 min or until HTR subsided, whichever came second.",
+          "confidence": "high"
+        },
+        "D3_recording_days": {
+          "score": 0,
+          "value": "1",
+          "evidence": "Day 0 (dosing day) only.",
+          "confidence": "high"
+        },
+        "D4_baseline": {
+          "score": 0,
+          "value": "No",
+          "evidence": "No pre-drug HTR recording.",
+          "confidence": "high"
+        },
+        "D5_followup": {
+          "score": 0,
+          "value": "No",
+          "evidence": "Recorded immediately after dosing only.",
+          "confidence": "high"
+        },
+        "D6_circadian": {
+          "score": 0,
+          "value": "No",
+          "evidence": "~30 min session.",
+          "confidence": "high"
+        },
+        "raw_total": 1
+      }
+    },
+    {
+      "assay_name": "Three-Chamber Test of Social Preference",
+      "assay_description": "60 x 42 x 13 cm plexiglass 3-chamber apparatus; 5-min center-chamber habituation then 10-min free exploration with stimulus mouse under wire-mesh cup vs empty cup; social chamber preference and social interaction preference measured 48 h post-dose.",
+      "experimental_conditions": {
+        "application_type": {
+          "value": "i.p.",
+          "evidence": "A single intraperitoneal (i.p.) dose of 1.0 mg/kg psilocybin or an equivalent volume of saline was administered.",
+          "confidence": "high"
+        },
+        "setup_habituation": {
+          "value": "yes",
+          "evidence": "The experimental subject mouse was placed in the center chamber and permitted 5 min of habituation in the center chamber.",
+          "confidence": "high"
+        },
+        "setup_restrain": {
+          "value": "no",
+          "evidence": "the subject mouse was permitted 10 min of free exploration of the entire three-chamber apparatus.",
+          "confidence": "high"
+        },
+        "food_restriction": {
+          "value": "during",
+          "evidence": "No food in the 3-chamber apparatus described.",
+          "confidence": "medium"
+        },
+        "water_restriction": {
+          "value": "during",
+          "evidence": "No water in the 3-chamber apparatus described.",
+          "confidence": "medium"
+        },
+        "time_to_assay": {
+          "value": "short_term_1to7d",
+          "value_minutes": 2880,
+          "evidence": "Sociability was measured using the three-chamber test of social preference (3CSP)... 48 h after drug administration.",
+          "confidence": "high"
+        }
+      },
+      "sample_size": {
+        "n_total": 75,
+        "n_male": 38,
+        "n_female": 37,
+        "n_per_group_min": 18,
+        "evidence": "Final 3CSP analyses included n = 36 UCMS mice (n = 18 females, n = 18 males) and n = 39 Control mice (n = 19 females, n = 20 males).",
+        "confidence": "medium"
+      },
+      "outcomes": {
+        "summary": "Psilocybin had no significant effect on social chamber preference or social interaction preference; stress status also had no effect. Males showed higher social chamber and interaction preference than females irrespective of treatment.",
+        "statistics": "3CSP-SC: Sex F(1,67)=6.6363, p=0.012; Stress F(1,67)=2.4229, p=0.124; Treatment F(1,67)=0.0755, p=0.784. 3CSP-I: Sex F(1,67)=13.0992, p<0.001; Stress F(1,67)=0.9878, p=0.324; Treatment F(1,67)=1.0264, p=0.315.",
+        "direction": "no_effect",
+        "dose_dependent": "n/a",
+        "sex_dependent": "no",
+        "time_dependent": "n/a",
+        "evidence": "There were no statistically significant effects of Stress Status (F(1,67) = 2.4229, p = 0.124) or Treatment (F(1,67) = 0.0755, p = 0.784) on 3CSP-SC... no significant effects of Stress Status... or Treatment (F(1,67) = 1.0264, p = 0.315) on 3CSP-I.",
+        "confidence": "high"
+      },
+      "behavioural_complexity": {
+        "B1_num_measures": {
+          "score": 1,
+          "value": "2-3",
+          "evidence": "Outcome measures included preference for social chamber (3CSP-SC) and preference for social interaction (3CSP-I).",
+          "confidence": "high"
+        },
+        "B2_temporal_dynamics": {
+          "score": 0,
+          "value": "No",
+          "evidence": "10-min totals only.",
+          "confidence": "high"
+        },
+        "B3_sequential_structure": {
+          "score": 0,
+          "value": "No",
+          "evidence": "not reported",
+          "confidence": "high"
+        },
+        "B4_ethological": {
+          "score": 1,
+          "value": "Yes",
+          "evidence": "the time the animal spent directly interacting with the stimulus mouse... Direct interaction was considered any physical touching of the subject mouse to the containment cup, as well as any time that the subject animal's head was oriented toward the containment cup within approximately 3 cm — social investigation scored.",
+          "confidence": "medium"
+        },
+        "B5_social": {
+          "score": 2,
+          "value": "Restricted interaction",
+          "evidence": "A strain-, sex-, and age-matched stimulus mouse was placed under the wire-mesh containment cup.",
+          "confidence": "high"
+        },
+        "B6_cognitive": {
+          "score": 0,
+          "value": "No",
+          "evidence": "Innate sociability; no learning requirement.",
+          "confidence": "high"
+        },
+        "B7_automated_classification": {
+          "score": 0,
+          "value": "No",
+          "evidence": "analyzed using Noldus EthoVision XT Software Version 17... and BORIS — position tracking and manual scoring.",
+          "confidence": "high"
+        },
+        "B8_multivariate": {
+          "score": 0,
+          "value": "No",
+          "evidence": "Three-way ANOVA only.",
+          "confidence": "high"
+        },
+        "raw_total": 4
+      },
+      "environmental_complexity": {
+        "E1_environment_type": {
+          "score": 0,
+          "value": "Standard apparatus",
+          "evidence": "The 3CSP apparatus consisted of a three-chamber plexiglass device measuring 60 cm (length) x 42 cm (width) x 13 cm (height).",
+          "confidence": "high"
+        },
+        "E2_shelter": {
+          "score": 0,
+          "value": "No",
+          "evidence": "No enclosed refuge in apparatus.",
+          "confidence": "high"
+        },
+        "E3_bedding": {
+          "score": 0,
+          "value": "No",
+          "evidence": "not reported",
+          "confidence": "low"
+        },
+        "E4_nesting": {
+          "score": 0,
+          "value": "No",
+          "evidence": "not reported",
+          "confidence": "low"
+        },
+        "E5_enrichment": {
+          "score": 0,
+          "value": "No",
+          "evidence": "Containment cups are test stimuli, not enrichment.",
+          "confidence": "high"
+        },
+        "E6_spatial": {
+          "score": 1,
+          "value": "Multiple zones or compartments",
+          "evidence": "three-chamber plexiglass device... chambers were separated by removable plexiglass dividers.",
+          "confidence": "high"
+        },
+        "E7_social_context": {
+          "score": 1,
+          "value": "Stimulus behind barrier",
+          "evidence": "stimulus mouse was placed under the wire-mesh containment cup.",
+          "confidence": "high"
+        },
+        "E8_food_water": {
+          "score": 0,
+          "value": "No",
+          "evidence": "No food/water in apparatus described.",
+          "confidence": "medium"
+        },
+        "raw_total": 2
+      },
+      "recording_duration": {
+        "D1_continuity": {
+          "score": 0,
+          "value": "Single session",
+          "evidence": "permitted 10 min of free exploration — one test session.",
+          "confidence": "high"
+        },
+        "D2_session_duration": {
+          "score": 0,
+          "value": "<15 min",
+          "evidence": "the subject mouse was permitted 10 min of free exploration.",
+          "confidence": "high"
+        },
+        "D3_recording_days": {
+          "score": 0,
+          "value": "1",
+          "evidence": "Day +2 only.",
+          "confidence": "high"
+        },
+        "D4_baseline": {
+          "score": 0,
+          "value": "No",
+          "evidence": "No pre-drug 3CSP recorded.",
+          "confidence": "high"
+        },
+        "D5_followup": {
+          "score": 1,
+          "value": "Yes",
+          "evidence": "48 h after drug administration.",
+          "confidence": "high"
+        },
+        "D6_circadian": {
+          "score": 0,
+          "value": "No",
+          "evidence": "10-min session.",
+          "confidence": "high"
+        },
+        "raw_total": 1
+      }
+    },
+    {
+      "assay_name": "Tail Suspension Test",
+      "assay_description": "Mice suspended by tail (tape 2–3 mm from tip) from bar 55 cm above bench, videorecorded 6 min; total mobility time scored manually in BORIS, 72 h post-dose.",
+      "experimental_conditions": {
+        "application_type": {
+          "value": "i.p.",
+          "evidence": "A single intraperitoneal (i.p.) dose of 1.0 mg/kg psilocybin or an equivalent volume of saline was administered.",
+          "confidence": "high"
+        },
+        "setup_habituation": {
+          "value": "not_reported",
+          "evidence": "Animals were moved into the behavior room at least one hour prior to the start of behavioral testing for acclimation — room acclimation only.",
+          "confidence": "medium"
+        },
+        "setup_restrain": {
+          "value": "yes",
+          "evidence": "Using a piece of tape affixed 2–3 mm from the end of the animal's tail, mice were attached to the suspension bar.",
+          "confidence": "high"
+        },
+        "food_restriction": {
+          "value": "during",
+          "evidence": "No food accessible while suspended.",
+          "confidence": "high"
+        },
+        "water_restriction": {
+          "value": "during",
+          "evidence": "No water accessible while suspended.",
+          "confidence": "high"
+        },
+        "time_to_assay": {
+          "value": "short_term_1to7d",
+          "value_minutes": 4320,
+          "evidence": "tail suspension test (TST)... 72 h after drug administration.",
+          "confidence": "high"
+        }
+      },
+      "sample_size": {
+        "n_total": 73,
+        "n_male": 40,
+        "n_female": 33,
+        "n_per_group_min": 14,
+        "evidence": "Final TST analyses included n = 34 UCMS mice (n = 14 females, n = 20 males) and n = 39 Control mice (n = 19 females, n = 20 males).",
+        "confidence": "medium"
+      },
+      "outcomes": {
+        "summary": "No significant effects of psilocybin, stress status, or sex on TST mobility time 72 h after dosing.",
+        "statistics": "Sex F(1,65)=2.5245, p=0.117; Stress F(1,65)=0.1700, p=0.682; Treatment F(1,65)=0.0458, p=0.831.",
+        "direction": "no_effect",
+        "dose_dependent": "n/a",
+        "sex_dependent": "no",
+        "time_dependent": "n/a",
+        "evidence": "Three-way ANOVA testing revealed no significant effects of Sex (F(1,65) = 2.5245, p = 0.117), Stress Status (F(1,65) = 0.1700, p = 0.682), or Treatment (F(1,65) = 0.0458, p = 0.831) on Mobility Time.",
+        "confidence": "high"
+      },
+      "behavioural_complexity": {
+        "B1_num_measures": {
+          "score": 0,
+          "value": "1",
+          "evidence": "Total mobility time was recorded for each animal.",
+          "confidence": "high"
+        },
+        "B2_temporal_dynamics": {
+          "score": 0,
+          "value": "No",
+          "evidence": "6-min total only.",
+          "confidence": "high"
+        },
+        "B3_sequential_structure": {
+          "score": 0,
+          "value": "No",
+          "evidence": "not reported",
+          "confidence": "high"
+        },
+        "B4_ethological": {
+          "score": 0,
+          "value": "No",
+          "evidence": "Animals were considered mobile when exhibiting overt, intentional, and escape-related movements — immobility-type measure.",
+          "confidence": "high"
+        },
+        "B5_social": {
+          "score": 0,
+          "value": "None",
+          "evidence": "No social component.",
+          "confidence": "high"
+        },
+        "B6_cognitive": {
+          "score": 0,
+          "value": "No",
+          "evidence": "No learning component.",
+          "confidence": "high"
+        },
+        "B7_automated_classification": {
+          "score": 0,
+          "value": "No",
+          "evidence": "A blinded experimenter then quantified mobility time using the BORIS behavioral scoring software.",
+          "confidence": "high"
+        },
+        "B8_multivariate": {
+          "score": 0,
+          "value": "No",
+          "evidence": "Three-way ANOVA only.",
+          "confidence": "high"
+        },
+        "raw_total": 0
+      },
+      "environmental_complexity": {
+        "E1_environment_type": {
+          "score": 0,
+          "value": "Standard apparatus",
+          "evidence": "The TST apparatus consisted of a metal suspension bar elevated 55 cm above the benchtop surface and a three-walled white background.",
+          "confidence": "high"
+        },
+        "E2_shelter": {
+          "score": 0,
+          "value": "No",
+          "evidence": "definitionally absent",
+          "confidence": "high"
+        },
+        "E3_bedding": {
+          "score": 0,
+          "value": "No",
+          "evidence": "definitionally absent (suspended)",
+          "confidence": "high"
+        },
+        "E4_nesting": {
+          "score": 0,
+          "value": "No",
+          "evidence": "definitionally absent",
+          "confidence": "high"
+        },
+        "E5_enrichment": {
+          "score": 0,
+          "value": "No",
+          "evidence": "definitionally absent",
+          "confidence": "high"
+        },
+        "E6_spatial": {
+          "score": 0,
+          "value": "Single open space",
+          "evidence": "Single suspension bar; no compartments.",
+          "confidence": "high"
+        },
+        "E7_social_context": {
+          "score": 0,
+          "value": "Alone",
+          "evidence": "mice were attached to the suspension bar individually.",
+          "confidence": "high"
+        },
+        "E8_food_water": {
+          "score": 0,
+          "value": "No",
+          "evidence": "definitionally absent",
+          "confidence": "high"
+        },
+        "raw_total": 0
+      },
+      "recording_duration": {
+        "D1_continuity": {
+          "score": 0,
+          "value": "Single session",
+          "evidence": "videorecorded for 6 min — one session.",
+          "confidence": "high"
+        },
+        "D2_session_duration": {
+          "score": 0,
+          "value": "<15 min",
+          "evidence": "mice were attached to the suspension bar and videorecorded for 6 min.",
+          "confidence": "high"
+        },
+        "D3_recording_days": {
+          "score": 0,
+          "value": "1",
+          "evidence": "Day +3 only.",
+          "confidence": "high"
+        },
+        "D4_baseline": {
+          "score": 0,
+          "value": "No",
+          "evidence": "No pre-drug TST.",
+          "confidence": "high"
+        },
+        "D5_followup": {
+          "score": 1,
+          "value": "Yes",
+          "evidence": "72 h after drug administration.",
+          "confidence": "high"
+        },
+        "D6_circadian": {
+          "score": 0,
+          "value": "No",
+          "evidence": "6-min session.",
+          "confidence": "high"
+        },
+        "raw_total": 1
+      }
+    }
+  ],
+  "judge_notes": [
+    "All three candidates identified the same four assays (SPT, HTR, 3CSP, TST); no merging or dropping required.",
+    "SPT B1 scored 2-3 (SPP and SPP Change both reported); gemma's score/value mismatch corrected.",
+    "SPT E1 = Home cage (modal; test run in single-housed cages). E3 bedding = Yes (modal; cages described with sawdust bedding).",
+    "SPT D5 = Yes: post-dose SPT occurred 24 h after dosing (gemma's No overridden). 3CSP and TST D5 = Yes (48 h and 72 h post-dose; gemma overridden).",
+    "3CSP B4 = Yes (modal; direct interaction/sniffing toward stimulus cup is social investigation); B1 corrected to score 1 for 2 preference measures.",
+    "3CSP/TST time_to_assay = short_term_1to7d (48 h/72 h); gemma's early_2to24h was incorrect.",
+    "3CSP sex_dependent set to 'no': sex had a main effect on sociability but did not modulate the psilocybin effect (no interaction reported).",
+    "HTR/TST setup_habituation = not_reported: only behaviour-room acclimation, which the rubric excludes.",
+    "group_housing = no: animals were single-housed during behavioural testing (initially group-housed 5/cage), per rubric instruction to report housing during testing.",
+    "enrichment_housing overridden to 'yes' (medium): stressor descriptions state bedding and enrichment were removed from the home cage, implying enrichment present.",
+    "TST n_male corrected to 40 (20+20) and n_female 33 (14+19); SPT n_total taken from post-dose analysis (70)."
+  ],
+  "study_level_scores": {
+    "behavioural_complexity_max": 5.0,
+    "environmental_complexity_max": 4.09,
+    "recording_duration_max": 10.91,
+    "behavioural_complexity_mean": 1.56,
+    "environmental_complexity_mean": 1.71,
+    "recording_duration_mean": 3.75
+  },
+  "low_confidence_count": 14,
+  "judge_provider": "foundry",
+  "judge_model": "claude-opus-5-5",
+  "judge_effort": "high",
+  "judge_input_models": [
+    "qwen",
+    "deepseek4",
+    "gemma4"
+  ],
+  "scoring": {
+    "scored_at": "2026-12-17T10:52:15+00:00",
+    "ensemble": {
+      "qwen": "qwen3.5-397b-a17b",
+      "deepseek4": "deepseek-v4-flash-0731",
+      "gemma4": "gemma-4-31b-it"
+    },
+    "candidates": {
+      "qwen": "qwen3.5-397b-a17b",
+      "deepseek4": "deepseek-v4-flash-0731",
+      "gemma4": "gemma-4-31b-it"
+    },
+    "missing": [],
+    "judge": "claude-opus-5-5",
+    "judged_by": "claude-opus-5-5",
+    "judge_provider": "foundry",
+    "judge_effort": "high",
+    "declined_by": "",
+    "rubric": "5958a59b26",
+    "judge_rubric": "b88b1ef8be",
+    "code": "7cee49985e",
+    "setup_id": "a8f573ea",
+    "setup": "deepseek-v4-flash-0731 + gemma-4-31b-it + qwen3.5-397b-a17b | judge claude-opus-5-5 (high)"
+  },
+  "judge_usage": {
+    "input_tokens": 70289,
+    "output_tokens": 13009,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  }
+}
